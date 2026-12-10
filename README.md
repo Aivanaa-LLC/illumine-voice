@@ -28,3 +28,15 @@ is no server, no account, and nothing about the reader is sent anywhere.
 
 The app embeds ONNX Runtime 1.23.2 (MIT, Microsoft), built with only the
 operators this model uses.
+
+## How this repo is used
+
+- The repo itself only holds this README. The voice files are attached to GitHub **releases**, and the Illumine app downloads them when a reader taps *Download* in Settings ▸ Reading voice.
+- The app code lives in `Aivanaa-LLC/Illumine` (App Store: Bible Tracker, bundle `com.aivanaapps.illumine`, App Store Connect id 6808813663).
+
+## Publishing a new voice release
+
+1. Build the files listed above (model, voices, `core.ikp`, translation packs, `words.json`) from the Illumine project.
+2. Create a new GitHub release in this repo and attach the files. Keep the file names the app expects.
+3. Update the Illumine app's download source only if the release tag or file names change, then test the download on a real iPhone.
+4. Keep the licence section above accurate for every file you add.
